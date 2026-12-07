@@ -1,0 +1,28 @@
+/* ==========================================================================
+   07 - ANIMATIONS
+   Keyframes and the scroll-reveal effect.
+   ========================================================================== */
+
+/* Expanding ring on the wax seal */
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 #c4455c66;
+  }
+  70%,
+  100% {
+    box-shadow: 0 0 0 16px #c4455c00;
+  }
+}
+
+/* Scroll reveal: elements start faded and slightly low ("rv")... */
+.rv {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+/* ...then glide into place when js/reveal.js adds "in" */
+.rv.in {
+  opacity: 1;
+  transform: none;
+}

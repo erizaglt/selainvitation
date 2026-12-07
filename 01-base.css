@@ -1,0 +1,43 @@
+/* ==========================================================================
+   01 - BASE
+   Reset, global element defaults, and tiny utility classes.
+   ========================================================================== */
+
+/* Include padding and border in every element's width/height */
+* {
+  box-sizing: border-box;
+}
+
+/* Stop iOS from auto-enlarging text in landscape */
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--blush);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 20px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Form controls inherit the page font instead of the browser default */
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+/* Utility: fully hide an element (set by JS after the cover animation) */
+.hidden {
+  display: none !important;
+}
+
+/* Keyboard focus ring (only shown for keyboard users) */
+:focus-visible {
+  outline: 2px solid var(--rose);
+  outline-offset: 3px;
+}

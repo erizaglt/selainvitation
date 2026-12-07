@@ -1,0 +1,66 @@
+/* ==========================================================================
+   03 - INVITATION PAGE FRAME
+   The card container, its gold keyline, and all decorative floral images.
+   ========================================================================== */
+
+/* The invitation card (hidden until the envelope is opened) */
+.page {
+  position: relative;
+  width: min(100%, 520px);
+  margin: 0 auto;
+  background: var(--paper);
+  overflow: hidden;
+  box-shadow: 0 0 60px #c9909922;
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+
+/* Added by js/cover.js to fade the card in */
+.page.shown {
+  opacity: 1;
+}
+
+/* Double gold keyline echoing the cover frame */
+.page:before {
+  content: '';
+  position: absolute;
+  z-index: 0;
+  inset: 18px 6.9%;
+  border: 1px solid var(--gold-line);
+  outline: 1px solid var(--gold-line);
+  outline-offset: -6px;
+  pointer-events: none;
+}
+
+/* ----- Corner florals (top-left, top-right, bottom-left, bottom-right) ----- */
+.fl {
+  position: absolute;
+  z-index: 2;
+  pointer-events: none;
+  height: auto;
+  user-select: none;
+}
+
+.fl-tl { top: 0;    left: 0;  width: 60%; }
+.fl-tr { top: 0;    right: 0; width: 40%; }
+.fl-bl { bottom: 0; left: 0;  width: 58%; }
+.fl-br { bottom: 0; right: 0; width: 60%; }
+
+/* ----- Side florals running down both edges (faded, behind the text) ----- */
+.fl-side {
+  position: absolute;
+  z-index: 0;
+  pointer-events: none;
+  height: auto;
+  opacity: 0.6;
+  width: 26%;
+}
+
+/* Left / right placement (pushed slightly off-canvas) */
+.fl-side.l { left: -7%; }
+.fl-side.r { right: -7%; }
+
+/* Mirroring variants so one image can be reused without looking repeated */
+.fl-side.fx  { transform: scaleX(-1); }       /* flip horizontally */
+.fl-side.fy  { transform: scaleY(-1); }       /* flip vertically   */
+.fl-side.fxy { transform: scale(-1, -1); }    /* flip both         */

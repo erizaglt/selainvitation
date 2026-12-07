@@ -1,0 +1,47 @@
+/* ==========================================================================
+   08 - RESPONSIVE & ACCESSIBILITY
+   Keep this file LAST so these rules override the earlier ones.
+   ========================================================================== */
+
+/* ----- Tablets and desktops: slightly larger text, cover keeps phone ratio ----- */
+@media (min-width: 700px) {
+  body {
+    font-size: 21px;
+  }
+
+  .cover-col {
+    width: calc(100svh * 0.5628);
+  }
+}
+
+/* ----- Respect "reduce motion" system setting ----- */
+@media (prefers-reduced-motion: reduce) {
+  /* No scroll-reveal movement */
+  .rv {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  /* RSVP pill appears without sliding */
+  .rsvp-btn {
+    transition: none;
+  }
+
+  /* No pulsing seal */
+  .seal-pulse {
+    animation: none;
+  }
+
+  /* Cover and page switch almost instantly, with no zoom */
+  .cover,
+  .art-inner,
+  .page {
+    transition-duration: 0.01s;
+    transition-delay: 0s;
+  }
+
+  .cover.opening .art-inner {
+    transform: none;
+  }
+}

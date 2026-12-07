@@ -1,0 +1,292 @@
+/* ==========================================================================
+   05 - SECTIONS
+   Layout for each block of the invitation, top to bottom:
+   hero > details > gifts > dress code > reminder > RSVP > footer.
+   ========================================================================== */
+
+/* ----- Generic section wrapper ----- */
+.sec {
+  position: relative;
+  z-index: 1;
+  padding: 52px 15% 36px;
+  text-align: center;
+}
+
+/* Direct children sit above the side florals */
+.sec > * {
+  position: relative;
+  z-index: 3;
+}
+
+/* Optional soft pink band that fades in and out at top/bottom */
+.tint {
+  background: linear-gradient(
+    180deg,
+    #fcf1f300 0,
+    #fcf1f3b3 14%,
+    #fcf1f3b3 86%,
+    #fcf1f300 100%
+  );
+}
+
+/* ==========================================================================
+   HERO - title, portrait, name, verse
+   ========================================================================== */
+.hero {
+  padding-top: 200px;          /* room for the top corner florals */
+  padding-bottom: 0;
+}
+
+.hero .kicker {
+  margin-bottom: 10px;
+}
+
+.hero .h {
+  margin-bottom: 26px;
+}
+
+/* Arched portrait photo (rounded top, soft bottom corners) */
+.portrait {
+  display: block;
+  height: auto;
+  width: min(66%, 260px);
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: 45% 50%;
+  margin: 0 auto 4px;
+  border-radius: 999px 999px 18px 18px;
+  border: 6px solid #fff;
+  outline: 1px solid var(--gold-line);
+  box-shadow: 0 14px 34px #7a4a5a26;
+}
+
+/* Landscape portrait at the venue section (rounded rectangle) */
+.portrait.ride {
+  width: 100%;
+  aspect-ratio: auto;
+  object-fit: cover;
+  border-radius: 20px;
+  margin: 22px auto 26px;
+}
+
+/* Landscape portrait in the footer */
+.portrait.wide {
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  object-position: 8% 50%;
+  border-radius: 20px;
+  margin-bottom: 34px;
+}
+
+/* Large script name "Selah" */
+.hero .script {
+  font-size: clamp(96px, 30vw, 140px);
+  line-height: 0.9;
+  margin: 22px 0 0;
+}
+
+.hero .copy {
+  max-width: 23em;
+}
+
+/* ==========================================================================
+   DETAILS - countdown, date/time, venue, directions
+   ========================================================================== */
+.details {
+  padding-top: 40px;
+}
+
+/* Date and time block */
+.when {
+  margin: 20px 0 6px;
+}
+
+.when .day {
+  font-family: var(--caps);
+  font-size: 19px;
+  letter-spacing: 0.2em;
+  color: var(--ink);
+}
+
+.when .date {
+  display: block;
+  font-size: clamp(30px, 8vw, 40px);
+  font-weight: 500;
+  line-height: 1.1;
+  margin: 4px 0;
+  color: var(--ink);
+}
+
+.when .time {
+  font-style: italic;
+  font-size: 24px;
+  color: var(--rose);
+}
+
+/* Venue name and address */
+.venue {
+  margin: 0 auto 24px;
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.venue strong {
+  display: block;
+  font-weight: 600;
+  font-size: 23px;
+  color: var(--ink);
+}
+
+/* ==========================================================================
+   GIFT IDEAS
+   ========================================================================== */
+.gift-list {
+  list-style: none;
+  margin: 20px auto;
+  padding: 0;
+  max-width: 22em;
+  text-align: left;
+}
+
+.gift-list li {
+  position: relative;
+  padding: 0 0 0 26px;
+  margin: 0 0 14px;
+  line-height: 1.5;
+}
+
+/* Default bullet: small gold diamond */
+.gift-list li:before {
+  content: '';
+  position: absolute;
+  left: 3px;
+  top: 0.62em;
+  width: 8px;
+  height: 8px;
+  background: var(--gold);
+  transform: rotate(45deg);
+}
+
+/* Emoji variant: hide the diamond and show the emoji instead */
+.gift-list.emoji li:before {
+  display: none;
+}
+
+.gift-list.emoji li {
+  padding-left: 36px;
+}
+
+.gift-list.emoji li span {
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 22px;
+  line-height: 1.4;
+}
+
+/* Thank-you line under the gift list */
+.closing {
+  font-style: italic;
+  color: var(--rose);
+  font-size: 21px;
+}
+
+/* ==========================================================================
+   DRESS CODE - colour swatches and Ninong/Ninang box
+   ========================================================================== */
+.swatches {
+  display: flex;
+  justify-content: center;
+  gap: 8px 10px;
+  flex-wrap: wrap;
+  margin: 22px -7% 6px;
+}
+
+.sw {
+  width: 56px;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.2;
+  color: var(--muted);
+}
+
+/* The coloured circle (colour is set inline in the HTML) */
+.sw i {
+  display: block;
+  width: 34px;
+  height: 34px;
+  margin: 0 auto 5px;
+  border-radius: 50%;
+  box-shadow: 0 0 0 3px #fff, 0 0 0 4px var(--gold-line);
+}
+
+/* Bordered box for Ninongs & Ninangs */
+.gp {
+  margin: 26px auto 0;
+  padding: 22px 18px 14px;
+  border: 1px solid var(--gold-line);
+  background: #fffdf9;
+  position: relative;
+}
+
+/* Inner second border */
+.gp:before {
+  content: '';
+  position: absolute;
+  inset: 4px;
+  border: 1px solid #efe2c6;
+  pointer-events: none;
+}
+
+.gp .h {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+/* ==========================================================================
+   CLOSING NOTE - signature
+   ========================================================================== */
+.sign {
+  font-style: italic;
+  font-size: 22px;
+  line-height: 1.5;
+}
+
+.sign b {
+  display: block;
+  font-style: italic;
+  font-weight: 400;
+  color: inherit;
+  font-size: inherit;
+  margin-top: 4px;
+}
+
+/* ==========================================================================
+   RSVP
+   ========================================================================== */
+.rsvp {
+  padding-bottom: 40px;
+}
+
+/* ==========================================================================
+   FOOTER - final photo and thank-you
+   ========================================================================== */
+.foot {
+  padding: 40px 15% 250px;     /* extra bottom space for the corner florals */
+}
+
+.foot .script {
+  font-size: clamp(46px, 13vw, 60px);
+}
+
+.foot .h {
+  font-size: clamp(28px, 8vw, 36px);
+  margin: 6px 0 0;
+}
+
+.foot .kicker {
+  margin-top: 6px;
+  font-size: 14px;
+  letter-spacing: 0.16em;
+  line-height: 1.7;
+}

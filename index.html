@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- ===== Meta ===== -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#fffdfb">
+  <title>Selah’s Child Dedication &amp; 2nd Birthday</title>
+  <meta name="description" content="You’re invited to Selah’s Child Dedication and 2nd Birthday celebration, Saturday, December 19, 2026.">
+
+  <!-- ===== Google Fonts: Cormorant Garamond, Cormorant SC, Great Vibes ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Cormorant+SC:wght@500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <!-- ===== Stylesheets (order matters: later files override earlier ones) ===== -->
+  <link rel="stylesheet" href="../css/00-variables.css">
+  <link rel="stylesheet" href="../css/01-base.css">
+  <link rel="stylesheet" href="../css/02-cover.css">
+  <link rel="stylesheet" href="../css/03-page.css">
+  <link rel="stylesheet" href="../css/04-typography.css">
+  <link rel="stylesheet" href="../css/05-sections.css">
+  <link rel="stylesheet" href="../css/06-components.css">
+  <link rel="stylesheet" href="../css/07-animations.css">
+  <link rel="stylesheet" href="../css/08-responsive.css">
+</head>
+<body>
+
+  <!-- ======================================================================
+       COVER: envelope screen. Tap the envelope to open the invitation.
+       ====================================================================== -->
+  <div class="cover" id="cover">
+    <div class="cover-col">
+      <div class="art">
+        <div class="art-inner">
+          <img src="../assets/images/cover-envelope.webp" alt="" width="941" height="1672" decoding="async" fetchpriority="high">
+          <!-- Pulsing ring on the wax seal (decorative) -->
+          <span class="seal-pulse" aria-hidden="true"></span>
+          <!-- Invisible button over the envelope -->
+          <button class="env-hit" id="envelope" type="button" aria-label="Open Selah’s invitation"></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       INVITATION (hidden until the envelope is opened)
+       ====================================================================== -->
+  <main class="page" id="page" hidden>
+
+    <!-- ----- Corner florals (top) ----- -->
+    <img class="fl fl-tl" src="../assets/images/floral-top-left.webp" alt="" aria-hidden="true">
+    <img class="fl fl-tr" src="../assets/images/floral-top-right.webp" alt="" aria-hidden="true">
+
+    <!-- ----- Side florals down both edges (l = left, r = right; fx/fy/fxy = mirrored) ----- -->
+    <img class="fl-side l fx"  style="top:16%" src="../assets/images/floral-top-right.webp" alt="" aria-hidden="true">
+    <img class="fl-side r fx"  style="top:24%" src="../assets/images/floral-top-left.webp"  alt="" aria-hidden="true">
+    <img class="fl-side l fy"  style="top:38%" src="../assets/images/floral-top-left.webp"  alt="" aria-hidden="true">
+    <img class="fl-side r fy"  style="top:48%" src="../assets/images/floral-top-right.webp" alt="" aria-hidden="true">
+    <img class="fl-side l fxy" style="top:60%" src="../assets/images/floral-top-right.webp" alt="" aria-hidden="true">
+    <img class="fl-side r fxy" style="top:70%" src="../assets/images/floral-top-left.webp"  alt="" aria-hidden="true">
+    <img class="fl-side l "    style="top:80%" src="../assets/images/floral-top-left.webp"  alt="" aria-hidden="true">
+
+    <!-- ====================================================================
+         1. HERO: title, portrait, name, Bible verse
+         ==================================================================== -->
+    <section class="sec hero">
+      <p class="kicker">You are warmly invited!</p>
+      <h1 class="h"><span class="sm">Please join us for the</span>Child Dedication &amp;<br>2nd Birthday<br>Celebration<span class="sm">of our daughter…</span></h1>
+      <img class="portrait" src="../assets/images/portrait-hero.webp" alt="Selah smiling in her white ruffled dress, seated among flowers" width="1200" height="932">
+      <p class="script">Selah</p>
+      <p class="verse">“I prayed for this child, and the Lord has granted me what I asked of him.”<cite>— 1 Samuel 1:27</cite></p>
+    </section>
+
+    <!-- ====================================================================
+         2. DETAILS: countdown, date, venue, directions
+         ==================================================================== -->
+    <section class="sec details tint">
+      <p class="kicker">A day to remember</p>
+
+      <!-- Live countdown (numbers are filled in by js/countdown.js) -->
+      <div class="count" id="count" aria-label="Countdown to the celebration">
+        <div><b id="cd">0</b><span>Days</span></div>
+        <div><b id="ch">0</b><span>Hours</span></div>
+        <div><b id="cm">0</b><span>Mins</span></div>
+        <div><b id="cs">0</b><span>Secs</span></div>
+      </div>
+
+      <!-- Date and time -->
+      <div class="when">
+        <span class="day">SATURDAY</span>
+        <span class="date">December 19, 2026</span>
+        <span class="time">at two o’clock in the afternoon</span>
+      </div>
+
+      <div class="rule" aria-hidden="true"><i></i></div>
+
+      <!-- Venue -->
+      <p class="venue"><strong>Vidon Events Hall</strong>D’One Resort &amp; Restaurant<br>Maharlika Rd., Brgy. San Salvador<br>Baras, Rizal</p>
+
+      <img class="portrait ride" src="../assets/images/portrait-venue.webp" alt="Selah in her cream dress, riding a pearl-white toy car among flowers" width="1000" height="894">
+
+      <div class="btns">
+        <a class="btn" href="https://share.google/v3OSQbgspNcnUIOqr" target="_blank" rel="noopener">Get Directions</a>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         3. GIFT IDEAS
+         ==================================================================== -->
+    <section class="sec">
+      <p class="kicker">A little something</p>
+      <h2 class="h">Gift Ideas</h2>
+      <p class="copy">Your presence and prayers are all that we could ever ask for. But if you’d like to surprise her, here’s a little something more! 🎁</p>
+      <ul class="gift-list emoji">
+        <li><span aria-hidden="true">👗</span>Our little sunshine loves to dress up in pretty outfits, all dolled up!</li>
+        <li><span aria-hidden="true">🏰</span>If you’d like to bless her with a monetary gift, it will go toward her little adventures and trips!</li>
+      </ul>
+      <p class="closing">Every little blessing means so much, and we are grateful for your love and thoughtfulness.</p>
+    </section>
+
+    <!-- ====================================================================
+         4. DRESS CODE: pastel swatches + Ninongs & Ninangs
+         ==================================================================== -->
+    <section class="sec tint">
+      <p class="kicker">A palette of pastels</p>
+      <h2 class="h">Dress Code</h2>
+      <p class="copy">Guests are encouraged to wear pastel shades of blush pink, peach, baby blue, lavender, or ivory.</p>
+
+      <!-- Colour swatches (circle colour set inline) -->
+      <div class="swatches" role="list">
+        <div class="sw" role="listitem"><i style="background:#e9b9c9"></i>Blush</div>
+        <div class="sw" role="listitem"><i style="background:#f4c9ad"></i>Peach</div>
+        <div class="sw" role="listitem"><i style="background:#b9cfe8"></i>Baby blue</div>
+        <div class="sw" role="listitem"><i style="background:#d8c5e7"></i>Lavender</div>
+        <div class="sw" role="listitem"><i style="background:#f3eadb"></i>Ivory</div>
+      </div>
+
+      <!-- Special note for godparents -->
+      <div class="gp">
+        <h3 class="h">For Ninongs &amp; Ninangs</h3>
+        <p class="copy">Kindly wear <strong>white</strong>.</p>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         5. GENTLE REMINDER + SIGNATURE
+         ==================================================================== -->
+    <section class="sec">
+      <p class="kicker">A gentle reminder</p>
+      <p class="copy">We would appreciate it if you could arrive on time so we can fully enjoy and celebrate this precious milestone in Selah’s life together. We look forward to sharing this special day with you!</p>
+      <div class="rule" aria-hidden="true"><i></i></div>
+      <p class="sign">With love,<b>Mommy Erica &amp; Papa Paul</b></p>
+    </section>
+
+    <!-- ====================================================================
+         6. RSVP (js/rsvp-pill.js hides the floating pill when this is near)
+         ==================================================================== -->
+    <section class="sec rsvp" id="rsvp-sec">
+      <p class="kicker">Kindly reply by December 11, 2026</p>
+      <p class="copy">For us to accommodate everyone who will attend, please reserve your seat by answering the form below.</p>
+      <div class="btns"><a class="btn" href="https://forms.gle/mD4ZnDCA4KZb2PLg8" target="_blank" rel="noopener">RSVP Form</a></div>
+    </section>
+
+    <!-- ====================================================================
+         7. FOOTER: closing photo and thank-you
+         ==================================================================== -->
+    <footer class="sec foot">
+      <img class="portrait wide" src="../assets/images/portrait-footer.webp" alt="Selah lying on a cream rug beside a wooden “Two” sign, smiling with her hands on her cheeks" width="1200" height="799">
+      <p class="script">We can’t wait</p>
+      <p class="h">to celebrate with you!</p>
+      <p class="kicker">Thank you for being part of Selah’s special day</p>
+    </footer>
+
+    <!-- ----- Corner florals (bottom) ----- -->
+    <img class="fl fl-bl" src="../assets/images/floral-bottom-left.webp" alt="" aria-hidden="true">
+    <img class="fl fl-br" src="../assets/images/floral-bottom-right.webp" alt="" aria-hidden="true">
+  </main>
+
+  <!-- Floating RSVP button (shown while scrolling; see js/rsvp-pill.js) -->
+  <a class="btn rsvp-btn" id="pill" href="https://forms.gle/mD4ZnDCA4KZb2PLg8" target="_blank" rel="noopener" hidden>RSVP</a>
+
+  <!-- Music mute/unmute button (revealed by js/cover.js after the envelope opens) -->
+  <button class="music-toggle" id="musicToggle" type="button" aria-label="Toggle background music" hidden>♪</button>
+
+  <!-- ======================================================================
+       SCRIPTS (config.js must load first; the rest read its settings)
+       ====================================================================== -->
+  <script src="../js/config.js"></script>
+  <script src="../js/cover.js"></script>
+  <script src="../js/countdown.js"></script>
+  <script src="../js/reveal.js"></script>
+  <script src="../js/rsvp-pill.js"></script>
+</body>
+</html>

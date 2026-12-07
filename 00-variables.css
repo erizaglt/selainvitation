@@ -1,0 +1,23 @@
+/* ==========================================================================
+   00 - DESIGN TOKENS
+   All colours and font stacks live here. Change a value once and it updates
+   across the entire invitation.
+   ========================================================================== */
+
+:root {
+  /* ----- Colours ----- */
+  --rose: #be506e;        /* primary accent: headings, buttons, focus ring */
+  --rose-soft: #f7dde4;   /* soft pink tint (reserved for backgrounds) */
+  --lav: #cfc8ea;         /* lavender tint (reserved for accents) */
+  --gold: #b8946a;        /* small labels, bullets, dividers */
+  --gold-line: #d9bf8f;   /* thin gold borders and keylines */
+  --ink: #5b4247;         /* main body text */
+  --muted: #8c7479;       /* secondary / helper text */
+  --paper: #fffdfb;       /* invitation card background */
+  --blush: #fbeff0;       /* page background outside the card */
+
+  /* ----- Font stacks (web fonts are loaded in the HTML <head>) ----- */
+  --script: 'Great Vibes', 'Snell Roundhand', 'Brush Script MT', cursive;
+  --serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --caps: 'Cormorant SC', 'Cormorant Garamond', Georgia, serif;
+}
